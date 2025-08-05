@@ -1,0 +1,31 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2019-10-07 00:22:48 --> An invalid name was submitted as the product name: Minced Meat (qeema) The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 02:26:33 --> An invalid name was submitted as the product name: Young's Honey 250 Grams The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 02:59:47 --> An invalid name was submitted as the product name: Fresh Cabbages(Ghobhi) The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 07:22:19 --> Severity: Notice --> Undefined offset: 4 /home/harismar/public_html/application/controllers/Home.php 28
+ERROR - 2019-10-07 07:22:19 --> The insert method must be passed an array containing data.
+ERROR - 2019-10-07 07:56:07 --> An invalid name was submitted as the product name: Strepsils Lozenges - Honey & Lemon The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 08:01:21 --> An invalid name was submitted as the product name: Fresh Tomatoes (Tamatar) The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 08:04:24 --> An invalid name was submitted as the product name: 3/29 Copper Cable The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 08:33:15 --> An invalid name was submitted as the product name: Fresh Turnip(Shaljam) The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 08:45:57 --> An invalid name was submitted as the product name: Fresh Brinjal(Bengan) The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 10:16:20 --> An invalid name was submitted as the product name: Young's Honey 125 Gram The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 10:30:10 --> An invalid name was submitted as the product name: Minced Meat (qeema) The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 12:08:25 --> An invalid name was submitted as the product name: Avsar 5Mg+160Mg Tablet The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 13:10:45 --> An invalid name was submitted as the product name: Calamox 62.5Mg/Ml Drops The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 13:29:22 --> Query error: Column 'sub_id' cannot be null - Invalid query: INSERT INTO `products` (`cat_id`, `sub_id`, `b_id`, `name`, `pro_nick`, `pro_sku`, `unit_price`, `price`, `qty`, `pro_desc`, `pro_detail`, `more_info`, `image`, `pro_keyword`, `on_sale`, `pro_status`) VALUES ('43', NULL, '0', 'Risek Insta 40Mg/1680Mg Sachet', '', '', '', '', 1, 'Risek Insta 40Mg/1680Mg Sachet', '', '', 'Risek_Insta_40Mg1680Mg_Sachet_copy.jpg', 'Risek Insta 40Mg/1680Mg Sachet', '2', 1)
+ERROR - 2019-10-07 13:39:09 --> Query error: Column 'sub_id' cannot be null - Invalid query: INSERT INTO `products` (`cat_id`, `sub_id`, `b_id`, `name`, `pro_nick`, `pro_sku`, `unit_price`, `price`, `qty`, `pro_desc`, `pro_detail`, `more_info`, `image`, `pro_keyword`, `on_sale`, `pro_status`) VALUES ('43', NULL, '0', 'Novidat 500Mg Tablet', '', '', '', '', 1, 'Novidat 500Mg Tablet', '', '', 'novidat-tab-500mg-2x5-santibioticstablets-582-700x700.jpg', 'Novidat 500Mg Tablet', '2', 1)
+ERROR - 2019-10-07 14:46:18 --> An invalid name was submitted as the product name: Cebosh 200Mg/5Ml Ds Suspension The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 15:04:55 --> An invalid name was submitted as the product name: Calamox 62.5Mg/Ml Drops The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 17:06:29 --> An invalid name was submitted as the product name: VIDAYLIN (M) SYP 120ML The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 17:06:32 --> An invalid name was submitted as the product name: Cartigen 500Mg+400Mg Tablet The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 17:46:46 --> An invalid name was submitted as the product name: Duphalac 667Mg/5Ml Syrup 120 The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 18:25:59 --> An invalid name was submitted as the product name: Axifer 100Mg/5Ml (Ampule) The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 20:02:41 --> An invalid name was submitted as the product name: Risek Insta 40Mg/1680Mg Sachet The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 20:29:17 --> An invalid name was submitted as the product name: Strepsils Lozenges - Honey & Lemon The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 20:56:09 --> An invalid name was submitted as the product name: Laziza Ras Malai(pistachio) 75 gm The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 20:58:38 --> An invalid name was submitted as the product name: Cytopan 50Mg/200Mcg Tablet The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 21:25:17 --> An invalid name was submitted as the product name: Minced Meat (qeema) The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 22:19:45 --> An invalid name was submitted as the product name: Cytopan 75Mg/200Mcg Tablet The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces
+ERROR - 2019-10-07 22:34:38 --> An invalid name was submitted as the product name: Fresh Tomatoes (Tamatar) The name can only contain alpha-numeric characters, dashes, underscores, colons, and spaces

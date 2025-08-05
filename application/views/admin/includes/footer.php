@@ -1,0 +1,8 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+<footer class="main-footer">
+    <div class="pull-right hidden-xs">
+      <b>Version</b> 2.4.0
+    </div>
+    <strong>Copyright &copy; 2018-2020 <a href="javascript:void(0);">Sufi Ali Ahmad</a>.</strong> All rights
+    reserved.
+  </footer>

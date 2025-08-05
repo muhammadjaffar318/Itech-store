@@ -1,0 +1,43 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/controllers/Home.php 33
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/controllers/Home.php 33
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/controllers/Home.php 34
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/controllers/Home.php 34
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/controllers/Home.php 35
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/controllers/Home.php 35
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 13
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 13
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 82
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 82
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 83
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 83
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 90
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 90
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 90
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 90
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 94
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 94
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 94
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 94
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 95
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 95
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 95
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 95
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 96
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 96
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 96
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 96
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 103
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 103
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 105
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 105
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 105
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 105
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 110
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 110
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 111
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 111
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type bool /home/itechpri/public_html/application/views/details.php 114
+ERROR - 2021-04-03 00:17:55 --> Severity: Notice --> Trying to access array offset on value of type null /home/itechpri/public_html/application/views/details.php 114
+ERROR - 2021-04-03 05:36:13 --> Severity: error --> Exception: Too few arguments to function Home::categories(), 0 passed in /home/itechpri/public_html/system/core/CodeIgniter.php on line 532 and exactly 1 expected /home/itechpri/public_html/application/controllers/Home.php 45

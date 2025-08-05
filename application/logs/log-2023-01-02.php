@@ -1,0 +1,8 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2023-01-02 06:38:05 --> Severity: error --> Exception: Too few arguments to function Authenticate::brandsName(), 0 passed in /home/itechpri/public_html/application/controllers/Home.php on line 343 and exactly 1 expected /home/itechpri/public_html/application/models/Authenticate.php 777
+ERROR - 2023-01-02 18:23:52 --> Severity: error --> Exception: Too few arguments to function Home::brands(), 0 passed in /home/itechpri/public_html/system/core/CodeIgniter.php on line 532 and exactly 1 expected /home/itechpri/public_html/application/controllers/Home.php 47
+ERROR - 2023-01-02 18:25:38 --> Severity: error --> Exception: Too few arguments to function Authenticate::brandsName(), 0 passed in /home/itechpri/public_html/application/controllers/Home.php on line 343 and exactly 1 expected /home/itechpri/public_html/application/models/Authenticate.php 777
+ERROR - 2023-01-02 18:25:52 --> Severity: error --> Exception: Too few arguments to function Home::priceRange(), 0 passed in /home/itechpri/public_html/system/core/CodeIgniter.php on line 532 and exactly 1 expected /home/itechpri/public_html/application/controllers/Home.php 131
+ERROR - 2023-01-02 18:29:12 --> Severity: error --> Exception: Too few arguments to function Home::categories(), 0 passed in /home/itechpri/public_html/system/core/CodeIgniter.php on line 532 and exactly 1 expected /home/itechpri/public_html/application/controllers/Home.php 89
+ERROR - 2023-01-02 18:32:04 --> Severity: error --> Exception: Too few arguments to function Home::details(), 0 passed in /home/itechpri/public_html/system/core/CodeIgniter.php on line 532 and exactly 1 expected /home/itechpri/public_html/application/controllers/Home.php 30

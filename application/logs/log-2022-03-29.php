@@ -1,0 +1,8 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2022-03-29 11:11:53 --> Severity: error --> Exception: Too few arguments to function Home::details(), 0 passed in /home/itechpri/public_html/system/core/CodeIgniter.php on line 532 and exactly 1 expected /home/itechpri/public_html/application/controllers/Home.php 30
+ERROR - 2022-03-29 11:12:03 --> Severity: error --> Exception: Too few arguments to function Home::details(), 0 passed in /home/itechpri/public_html/system/core/CodeIgniter.php on line 532 and exactly 1 expected /home/itechpri/public_html/application/controllers/Home.php 30
+ERROR - 2022-03-29 11:12:23 --> Severity: error --> Exception: Too few arguments to function Home::details(), 0 passed in /home/itechpri/public_html/system/core/CodeIgniter.php on line 532 and exactly 1 expected /home/itechpri/public_html/application/controllers/Home.php 30
+ERROR - 2022-03-29 11:12:53 --> Severity: error --> Exception: Too few arguments to function Home::details(), 0 passed in /home/itechpri/public_html/system/core/CodeIgniter.php on line 532 and exactly 1 expected /home/itechpri/public_html/application/controllers/Home.php 30
+ERROR - 2022-03-29 11:13:07 --> Severity: error --> Exception: Too few arguments to function Home::details(), 0 passed in /home/itechpri/public_html/system/core/CodeIgniter.php on line 532 and exactly 1 expected /home/itechpri/public_html/application/controllers/Home.php 30
+ERROR - 2022-03-29 11:13:21 --> Severity: error --> Exception: Too few arguments to function Home::details(), 0 passed in /home/itechpri/public_html/system/core/CodeIgniter.php on line 532 and exactly 1 expected /home/itechpri/public_html/application/controllers/Home.php 30
